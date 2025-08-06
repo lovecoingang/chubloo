@@ -1,0 +1,31 @@
+{
+  "name": "Love Panda #0 First NFT",
+  "symbol": "LOVE",
+  "description": "The First Character",
+  "image": "https://drive.google.com/file/d/1-2mQzHPUQ4op5gpToJBCVm8kokfhiKvB/view",
+  "seller_fee_basis_points": 600,
+  "attributes": [
+    {
+      "trait_type": "Skill",
+      "value": "being the first"
+    }
+  ],
+  "collection": {
+    "name": "Love Gang",
+    "family": "Love"
+   },
+  "properties": {
+    "files": [
+      {
+        "uri": "https://drive.google.com/file/d/1-2mQzHPUQ4op5gpToJBCVm8kokfhiKvB/view",
+        "type": "image/png"
+      }
+    ],
+    "creators": [
+      {
+        "address": "AVVcv66T1WpRskHu5GXzWo5vE7ay4Ejx2BiVo7xoChd5",
+        "share": 100
+      }
+    ]
+  }
+}
